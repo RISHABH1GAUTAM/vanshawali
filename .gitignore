@@ -1,0 +1,7 @@
+﻿vanshawali-react/node_modules
+vanshawali-react/dist
+vanshawali-nestjs/node_modules
+vanshawali-nestjs/dist
+.env
+.env.*
+*.log
